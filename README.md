@@ -25,14 +25,18 @@
   <br>
   <table>
     <tr>
-      <td align="center" width="50%">
+      <td align="center" width="33.33%">
         <h3>🎓 Educação Profissional</h3>
         <p>Leciono sobre desenvolvimento de sistemas, cobrindo desde lógica de programação até arquiteturas complexas.</p>
       </td>
-      <td align="center" width="50%">
+      <td align="center" width="33.33%">
         <h3>🚀 <a href="https://www.fazbico.net/" target="_blank">Projeto FazBico</a></h3>
         <p>Plataforma SaaS para conectar prestadores de serviços locais via WhatsApp.</p>
         <p><sub><b>Stack:</b> React, TypeScript, TailwindCSS e Supabase.</sub></p>
+      </td>
+      <td align="center" width="33.33%">
+        <h3>🔗 <a href="https://maiscurto.com/" target="_blank">MaisCurto</a></h3>
+        <p>Novo projeto web disponível em <a href="https://maiscurto.com/" target="_blank">maiscurto.com</a>.</p>
       </td>
     </tr>
   </table>
